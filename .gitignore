@@ -1,0 +1,13 @@
+# sbt / Scala
+target/
+project/target/
+project/project/
+.bsp/
+.scala-build/
+.bloop/
+.metals/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
