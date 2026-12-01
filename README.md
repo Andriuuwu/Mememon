@@ -61,4 +61,4 @@ Proyecto desarrollado de forma individual en el curso Metodologías de Diseño y
 
 ## Autor
 
-Andres Donoso — [GitHub](https://github.com/Andriuuwu) · [LinkedIn](https://www.linkedin.com/in/andres-donoso-847304453/)
+Andres Donoso — [GitHub](https://github.com/Andriuuwu) · [LinkedIn](https://www.linkedin.com/in/andres-donoso-guerra/)
